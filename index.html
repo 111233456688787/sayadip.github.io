@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sayandip Bala - BCA graduate and MCA student skilled in Java, Python, SQL and web technologies.">
+  <title>Sayandip Bala | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <a href="#home" class="logo">SB<span>.</span></a>
+    <nav id="nav-menu" class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle light or dark theme">&#9788;</button>
+      <button id="menu-toggle" class="icon-btn menu-btn" aria-label="Open menu">&#9776;</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========== HERO ========== -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Hello, I'm</p>
+        <h1>Sayandip Bala</h1>
+        <h2 class="role">I am a <span id="typed"></span><span class="cursor">|</span></h2>
+        <p class="lead">
+          BCA graduate and MCA student with a strong foundation in programming,
+          databases and web technologies. I learn quickly and enjoy turning ideas into working software.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="Sayandip_Bala_CV.pdf" class="btn btn-outline" download>Download CV</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <img src="photo.jpg" alt="Portrait of Sayandip Bala">
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section id="about" class="section reveal">
+      <h3 class="section-title">About Me</h3>
+      <p class="about-text">
+        I am a Bachelor of Computer Applications graduate, currently pursuing a Master of Computer
+        Applications at RCC Institute of Information Technology, Kolkata. I am familiar with programming
+        fundamentals, web technologies, database management and data security, and I am always open
+        to learning new tools and taking on new challenges. I am looking for an entry-level opportunity
+        at a leading IT company where I can contribute to a team and keep growing.
+      </p>
+      <div class="stats">
+        <div class="stat"><strong>MCA</strong><span>Ongoing</span></div>
+        <div class="stat"><strong>BCA</strong><span>2024</span></div>
+        <div class="stat"><strong>7.29</strong><span>BCA CGPA</span></div>
+        <div class="stat"><strong>3</strong><span>Languages</span></div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section id="skills" class="section reveal">
+      <h3 class="section-title">Technical Skills</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Programming</h4>
+          <div class="chips"><span>Java</span><span>Python</span></div>
+        </article>
+        <article class="card">
+          <h4>Database</h4>
+          <div class="chips"><span>SQL</span><span>DBMS</span></div>
+        </article>
+        <article class="card">
+          <h4>Web Technologies</h4>
+          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <article class="card">
+          <h4>Computer Security</h4>
+          <div class="chips"><span>Data Security</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== EDUCATION ========== -->
+    <section id="education" class="section reveal">
+      <h3 class="section-title">Education</h3>
+      <div class="timeline">
+        <div class="t-item">
+          <span class="t-year">Ongoing</span>
+          <h4>Master of Computer Applications (MCA)</h4>
+          <p>RCC Institute of Information Technology, Kolkata</p>
+        </div>
+        <div class="t-item">
+          <span class="t-year">2024</span>
+          <h4>Bachelor of Computer Applications (BCA)</h4>
+          <p>Maulana Abul Kalam Azad University of Technology, West Bengal &middot; CGPA 7.29</p>
+        </div>
+        <div class="t-item">
+          <span class="t-year">2021</span>
+          <h4>Higher Secondary (Class XII)</h4>
+          <p>West Bengal Council of Higher Secondary Education</p>
+        </div>
+        <div class="t-item">
+          <span class="t-year">2019</span>
+          <h4>Madhyamik (Class X)</h4>
+          <p>West Bengal Board of Secondary Education</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section id="projects" class="section reveal">
+      <h3 class="section-title">Projects</h3>
+      <div class="cards">
+        <article class="card">
+          <h4>Personal Portfolio Website</h4>
+          <p>A responsive portfolio built with HTML, CSS and JavaScript, featuring a light/dark theme,
+             a typing animation and scroll animations.</p>
+          <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+        </article>
+        <!-- TODO: add your next project here. Copy one <article class="card"> block and edit it. -->
+        <article class="card card-soon">
+          <h4>More projects coming soon</h4>
+          <p>Currently building new projects with Python, Java and SQL.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section reveal">
+      <h3 class="section-title">Get In Touch</h3>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p>I am open to entry-level opportunities and would love to hear from you.</p>
+          <ul>
+            <li><strong>Email:</strong> <a href="mailto:sayandipbala@gmail.com">sayandipbala@gmail.com</a></li>
+            <li><strong>Location:</strong> Shyamnagar, West Bengal, India</li>
+            <!-- TODO: add your LinkedIn and GitHub links when ready:
+            <li><strong>LinkedIn:</strong> <a href="YOUR_LINKEDIN_URL">Profile</a></li>
+            <li><strong>GitHub:</strong> <a href="YOUR_GITHUB_URL">Profile</a></li>
+            -->
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Your message" required></textarea>
+          <p id="form-status" class="form-status" role="status"></p>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Sayandip Bala. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
